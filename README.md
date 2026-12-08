@@ -82,8 +82,6 @@ Building RoRo with and for a real estate brokerage: client discovery, demos, tra
 **AI Engineer, Amrood Labs** · Apr 2025 – Sep 2026
 Production AI applications and FastAPI services: RAG pipelines, document intelligence, async processing, and Sportiv.ai built directly with a lawyer client.
 
-**Backend AI Engineer, CBSOL Pvt Ltd**
-Backend services with Python, FastAPI and REST APIs, AI-enabled backend workflows, cloud deployment and backend architecture.
 
 ---
 
